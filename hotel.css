@@ -1,0 +1,210 @@
+/* navbar start */
+#navbar {
+    background: whitesmoke;
+}
+
+#navbar.active {
+    background: lightgrey;
+}
+
+#logo {
+    font-size: 36px;
+    font-weight: 550;
+    color: black;
+    text-shadow: 1px 1px darkblue;
+    margin-bottom: 5px;
+}
+
+#logo span {
+    color: #1a73e8;
+    text-shadow: 1px 0px darkblue;
+}
+
+.navbar-toggler span {
+    color: #1a73e8;
+}
+
+.navbar-nav {
+    margin-left: 5px;
+}
+
+.nav-item .nav-link {
+    font-size: 16px;
+    font-weight: 550;
+    color: black;
+    text-shadow: 1px 0px darkblue;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    transition: 0.5s ease;
+}
+
+.nav-item .nav-link:hover {
+    background: #1a73e8;
+    color: white;
+}
+
+#navbar .btn {
+    text-shadow: 2px 2px darkblue;
+}
+
+/* navbar end */
+
+/* home section start */
+#a {
+    height: 780px;
+}
+
+#b {
+    margin-bottom: 250px;
+}
+
+#c {
+    color: #ffffff;
+    text-shadow: 4px 4px darkblue;
+}
+
+/*  home section end */
+
+/*  section hotels start */
+.xyz {
+    height: 250px;
+}
+
+.main-txt h1 {
+    text-align: center;
+    margin-top: 30px;
+    text-shadow: 1px 1px darkblue;
+    font-weight: 600;
+}
+
+.main-txt h1 span {
+    color: #1a73e8;
+}
+
+.packages {
+    margin-top: 50px;
+}
+
+.packages .card {
+    border-radius: 5px;
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.packages .card img {
+    border-radius: 5px;
+}
+
+.packages .card .card-body {
+    background: transparent;
+}
+
+.packages .card .card-body h3 {
+    font-size: 20px;
+    font-weight: 650;
+    text-shadow: 1px 0px darkblue;
+}
+
+.packages .card .card-body p {
+    font-size: 18px;
+    font-weight: 620;
+    text-shadow: 1px 0px darkblue;
+}
+
+.checked {
+    color: #1a73e8;
+}
+
+.star i {
+    font-size: 12.5px;
+    text-shadow: 1px 1px darkblue;
+}
+
+.packages .card .card-body h6 {
+    text-shadow: 1px 0px darkblue;
+}
+
+.packages .card .card-body a {
+    padding: 8px;
+    padding-top: 5px;
+    text-decoration: none;
+    background: #1a73e8;
+    color: white;
+    border-radius: 5px;
+    text-shadow: 2px 2px darkblue;
+}
+
+/*  section hotels end */
+
+/* about start */
+.about {
+    padding: 30px;
+    margin-top: 50px;
+    background: #f9f9f9;
+}
+
+.about h2 {
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px darkblue;
+
+}
+
+.about .card {
+    border-radius: 20px;
+}
+
+.about .card img {
+    border-radius: 20px;
+}
+
+.about p {
+    font-weight: 500;
+    text-shadow: 1px 0px darkblue;
+}
+
+@media(max-width:765px) {
+    .about {
+        padding: 0;
+    }
+}
+
+/* about end */
+
+/*  footer start */
+#footer {
+    width: 100%;
+    margin-top: 50px;
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+#footer h1 {
+    color: black;
+    font-weight: 600;
+    padding-top: 30px;
+    text-shadow: 1px 1px darkblue;
+}
+
+#footer p {
+    color: black;
+    text-shadow: 1px 0px darkblue;
+}
+
+.social-links i {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    background: black;
+    color: white;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s ease;
+    cursor: pointer
+}
+
+.social-links i:hover {
+    background: #1a73e8;
+}
+
+/*  footer end  */

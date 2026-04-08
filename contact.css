@@ -1,0 +1,136 @@
+/* navbar start */
+#navbar {
+    background: whitesmoke;
+}
+
+#navbar.active {
+    background: lightgrey;
+}
+
+#logo {
+    font-size: 36px;
+    font-weight: 550;
+    color: black;
+    text-shadow: 1px 1px darkblue;
+    margin-bottom: 5px;
+}
+
+#logo span {
+    color: #1a73e8;
+    text-shadow: 1px 0px darkblue;
+}
+
+.navbar-toggler span {
+    color: #1a73e8;
+}
+
+.navbar-nav {
+    margin-left: 5px;
+}
+
+.nav-item .nav-link {
+    font-size: 16px;
+    font-weight: 550;
+    color: black;
+    text-shadow: 1px 0px darkblue;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    transition: 0.5s ease;
+}
+
+.nav-item .nav-link:hover {
+    background: #1a73e8;
+    color: white;
+}
+
+#navbar .btn {
+    text-shadow: 2px 2px darkblue;
+}
+
+/* navbar end */
+
+/* contact us start */
+.container01 {
+    background-image: url(tourism/spain2.jpg);
+    background-size: cover;
+    padding: 30px;
+    margin-top: 90px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.container01 h3 {
+    margin-bottom: 10px;
+    text-shadow: 1px 0px darkblue;
+}
+
+.container01 p {
+    margin-bottom: 10px;
+    text-shadow: 1px 0px darkblue;
+}
+
+.container01 address p {
+    margin-bottom: 10px;
+    text-shadow: 1px 0px darkblue;
+}
+
+.map {
+    margin-top: 20px;
+}
+
+.form-label {
+    font-weight: bold;
+    text-shadow: 1px 0px darkblue;
+
+}
+
+.form-control {
+    font-weight: bold;
+    text-shadow: 1px 0px darkblue;
+
+}
+
+.container01 button {
+    text-shadow: 2px 2px darkblue;
+}
+
+/* contact us end*/
+
+/*  footer start */
+#footer {
+    width: 100%;
+    margin-top: 50px;
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+#footer h1 {
+    color: black;
+    font-weight: 600;
+    padding-top: 30px;
+    text-shadow: 1px 1px darkblue;
+}
+
+#footer p {
+    color: black;
+    text-shadow: 1px 0px darkblue;
+}
+
+.social-links i {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    background: black;
+    color: white;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s ease;
+    cursor: pointer
+}
+
+.social-links i:hover {
+    background: #1a73e8;
+}
+
+/*  footer end  */
